@@ -1,0 +1,14 @@
+App(
+    appid="apple_tv_remote",
+    name="Apple TV Remote",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="apple_tv_remote_app",
+    requires=["gui", "bt", "storage"],
+    stack_size=4096,
+    fap_category="Bluetooth",
+    fap_version="1.3",
+    fap_icon="assets/tv_remote.png",
+    fap_description="Apple TV BLE remote with TV infrared controls",
+    fap_weburl="https://github.com/1922558420/flipper-tv-remote",
+    fap_libs=["ble_profile"],
+)
